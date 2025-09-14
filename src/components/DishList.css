@@ -1,0 +1,130 @@
+
+.dish-list{
+    max-height: 100vh;
+}
+
+.dish-list-container{
+    width: 328px;
+    height: 585px;
+    top: 229px;
+    left: 16px;
+    opacity: 1;
+    gap: 24px;
+}
+
+.heading-container{
+    width: 318px;
+    height: 22px;
+    opacity: 1;
+    gap: 176px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 10px;
+
+}
+
+.heading{
+    width: 100px;
+    height: 22px;
+    opacity: 1;
+    font-family: Open Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1C1C1C;
+
+}
+
+.up-arrow-icon{
+    width: 6.374995708465595;
+    height: 10.857494354248079;
+    opacity: 1;
+    top: 7.29px;
+    left: 314.67px;
+    color: #3D3D3D;
+}
+
+.dishes-ul{
+    width: 328px;
+    height: 579px;
+    opacity: 1;
+    gap: 14px;
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    overflow-y: auto;
+    flex: 1 1 auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding-bottom: 120px;
+}
+
+.dishes-ul::-webkit-scrollbar {
+  display: none; 
+}
+
+.total-dishes-container{
+    width: 328px;
+    opacity: 1;
+    position: fixed;
+    bottom: 0;      
+    left: 0;          
+}
+
+.count-container{
+    height: 29px;
+    gap: 10px;
+    opacity: 1;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 20px;
+    padding-left: 16px;
+    background-color: #FFFAF4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.total-dishes-count{
+    font-family: Open Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.continue-btn-container{
+    height: 61px;
+    opacity: 1;
+    background-color: #FFFFFF;
+    box-shadow: 1px 0px 5px 0px #1C1C1C33;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.continue-btn{
+    width: 317px;
+    height: 39px;
+    gap: 10px;
+    opacity: 1;
+    border-radius: 8px;
+    padding-top: 10px;
+    padding-right: 28px;
+    padding-bottom: 10px;
+    padding-left: 28px;
+    background-color: #1C1C1C;
+    font-family: Open Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}

@@ -1,0 +1,210 @@
+
+.dish-card-container{
+    width: 285px;
+    height: 115px;
+    opacity: 1;
+    gap: 26px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 10px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.dish-details-container{
+    width:202px;
+    height: 94px;
+    opacity: 1;
+    gap: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.dish-name-container{
+    width: 136px;
+    height: 20px;
+    opacity: 1;
+    gap: 4px;
+    display: flex;
+    align-items: center;
+}
+
+.dish-name{
+    font-family: Open Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1C1C1C;
+}
+
+.frame-img{
+    width: 14;
+    height: 14;
+    opacity: 1;
+    gap: 10px;
+    border-radius: 4px;
+    border-width: 1px;
+    padding: 4px;
+
+}
+
+.description{
+    width: 202;
+    height: 32;
+    top: 32px;
+    font-family: Open Sans;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: left;
+    opacity: 0.5;
+
+
+}
+
+.read-more{
+    opacity: 2;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    
+}
+
+.ingredient-container{
+    width: 85px;
+    height: 18px;
+    opacity: 1;
+    gap: 4px;
+    display: flex;
+    align-items: center;
+}
+
+.Ingredient-image{
+    width: 13.395156860351562;
+    height: 13.016161918640137;
+    opacity: 1;
+    top: 2.5px;
+    left: 2px;
+
+}
+
+.ingredient{
+    font-family: Open Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FF8800;
+
+}
+
+.add-btn-container{
+    width: 100px;
+    height: 115px;
+    opacity: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.dish-image{
+    width: 100px;
+    height: 80px;
+    opacity: 1;
+    border-radius: 12px;
+    
+}
+
+.add-btn{
+    width: 64px;
+    height: 24px;
+    opacity: 1;
+    gap: 2px;
+    border-radius: 6px;
+    padding-top: 6px;
+    padding-right: 8px;
+    padding-bottom: 6px;
+    padding-left: 8px;
+    font-family: Open Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    border-width: 0px;
+    background-color: white;
+    color: #73AE78;
+    box-shadow: #ddd 1px 1px 1px 1px;
+    cursor: pointer;
+    outline: none;
+}
+
+.remove-btn{
+    width: 64px;
+    height: 24px;
+    opacity: 1;
+    gap: 2px;
+    border-radius: 6px;
+    padding-top: 6px;
+    padding-right: 8px;
+    padding-bottom: 6px;
+    padding-left: 8px;
+    font-family: Open Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    border-width: 0px;
+    background-color: white;
+    color: rgb(211, 66, 66);
+    box-shadow: #ddd 1px 1px 1px 1px;
+    cursor: pointer;
+    outline: none;
+}
+
+.popup{
+    width: 328px;
+    height: 365px;
+    top: 335px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    padding-top: 16px;
+    padding-bottom: 32px;
+    padding-left: 20px;
+    padding-right: 20px;
+    gap: 26px;
+    background-color: #FFFFFF;
+    opacity: 1;
+    position: fixed;
+    bottom: 0;      
+    left: 0;  
+    box-sizing: border-box;
+}
+
+.active-popup{
+    opacity: 0.5;
+}
+
+.popup-image{
+    width: 80%;
+    margin-left: 20px;
+}
+
+.add-on-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
